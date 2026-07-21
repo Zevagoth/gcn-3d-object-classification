@@ -1,0 +1,31 @@
+{
+  "run_name": "depth_4",
+  "best_test_acc": 0.8865638766519823,
+  "best_epoch": 79,
+  "epochs": 80,
+  "train_minutes": 15.424587261676788,
+  "total_params": 59978,
+  "device": "cuda",
+  "config": {
+    "hidden_channels": 128,
+    "num_gcn_layers": 4,
+    "dropout": 0.5,
+    "num_points": 1024,
+    "knn_k": 20,
+    "data_root": "data/ModelNet10",
+    "lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "epochs": 80,
+    "seed": 42,
+    "num_workers": 2,
+    "run_name": "depth_4",
+    "output_dir": "runs",
+    "device": "cuda",
+    "total_params": 59978,
+    "best_test_acc": 0.8865638766519823,
+    "best_epoch": 79,
+    "train_minutes": 15.424587261676788,
+    "extras": {}
+  }
+}

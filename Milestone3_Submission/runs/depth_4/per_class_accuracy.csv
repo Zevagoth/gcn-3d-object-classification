@@ -1,0 +1,11 @@
+class,support,correct,accuracy
+bathtub,50,45,0.900000
+bed,100,99,0.990000
+chair,100,99,0.990000
+desk,86,64,0.744186
+dresser,86,78,0.906977
+monitor,100,97,0.970000
+night_stand,86,59,0.686047
+sofa,100,93,0.930000
+table,100,75,0.750000
+toilet,100,96,0.960000
