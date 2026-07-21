@@ -84,11 +84,3 @@ python plot_results.py
 | **LR 5e-4 Sweep** | 87.4% | 72 | ~125K |
 | **Depth 4 Sweep** | 86.9% | 65 | ~168K |
 
----
-
-## 👤 Author
-
-**Hisham Jawarneh**  
-- Bachelor of Science in Data Science & Artificial Intelligence, Hashemite University  
-- GitHub: [@Zevagoth](https://github.com/Zevagoth)  
-- LinkedIn: [Hisham Jawarneh](https://www.linkedin.com/in/hisham-jawarneh-983670364/)
